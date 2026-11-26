@@ -1,0 +1,65 @@
+{
+  "pages": [
+    {
+      "path": "pages/accounts/index",
+      "style": {
+        "navigationBarTitleText": "账号与Cookie管理",
+        "navigationBarBackgroundColor": "#0f172a",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#0f172a"
+      }
+    },
+    {
+      "path": "pages/console/index",
+      "style": {
+        "navigationBarTitleText": "任务运行与实时控制台",
+        "navigationBarBackgroundColor": "#0f172a",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#0f172a"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "任务参数与后台保活",
+        "navigationBarBackgroundColor": "#0f172a",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#0f172a"
+      }
+    },
+    {
+      "path": "pages/webview/index",
+      "style": {
+        "navigationBarTitleText": "网页登录自动提取CK",
+        "navigationBarBackgroundColor": "#0f172a",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "快手极速版助手",
+    "navigationBarBackgroundColor": "#0f172a",
+    "backgroundColor": "#0f172a"
+  },
+  "tabBar": {
+    "color": "#94a3b8",
+    "selectedColor": "#ff5000",
+    "backgroundColor": "#1e293b",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/accounts/index",
+        "text": "账号配置"
+      },
+      {
+        "pagePath": "pages/console/index",
+        "text": "运行控制台"
+      },
+      {
+        "pagePath": "pages/settings/index",
+        "text": "参数与定时"
+      }
+    ]
+  }
+}

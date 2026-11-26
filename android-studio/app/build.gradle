@@ -1,0 +1,47 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'com.ksjsb.localhelper'
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = 'com.ksjsb.localhelper'
+        minSdk = 24
+        targetSdk = 34
+        versionCode = 100
+        versionName = '1.0.0'
+    }
+
+    signingConfigs {
+        release {
+            storeFile file('ksjsb-release.jks')
+            storePassword 'ksjsb123456'
+            keyAlias 'ksjsb'
+            keyPassword 'ksjsb123456'
+            enableV1Signing = true
+            enableV2Signing = true
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            shrinkResources = false
+            signingConfig = signingConfigs.release
+        }
+        debug {
+            signingConfig = signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+}
